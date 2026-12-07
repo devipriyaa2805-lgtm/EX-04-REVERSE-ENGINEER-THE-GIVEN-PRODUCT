@@ -30,15 +30,16 @@
   ###   ●	Close the doors of the 3d printer.
   ###   ●	Open the file from the USB storage and select the Print option.
 
-## Input:
+## INPUT:
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d1febcff-464c-4eae-9f5f-af56c23011f0" />
 
 ### OUTPUT:
 
-![Uploading image.png…]()
-
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/21fd243a-d5c1-4a67-9db9-db151243ae60" />
 
 ### Name: Devi Priya S
 ### Register Number: 26016704
 
 ## RESULT:
-###   Thus, the given product is reverse engineered and prototyped using 3D Printer.
+### Thus, the given product is reverse engineered and prototyped using 3D Printer.
