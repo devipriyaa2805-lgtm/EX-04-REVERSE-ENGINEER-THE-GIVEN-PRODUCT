@@ -32,7 +32,9 @@
 
 ## Input:
 
-### Output:
+### OUTPUT:
+
+![Uploading image.png…]()
 
 
 ### Name: Devi Priya S
