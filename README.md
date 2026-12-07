@@ -1,6 +1,6 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex.No 10 - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 06-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -21,7 +21,7 @@
 ### Step 8.:- select the Scale option for design scale according to build tack plate area and then
 ### after click the start option and select printing option standard as shown in below figure.
 ### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
+### Step 10.:- After generate the gcode format then follow the these instructions:
   ###   ●	Switch on the 3d printer.
   ###   ●	Place your Pen drive in USB.
   ###   ●	Clean your surface bed plate.
@@ -35,8 +35,8 @@
 ### Output:
 
 
-### Name:
-### Register Number:
+### Name: Devi Priya S
+### Register Number: 26016704
 
 ## RESULT:
-###   Thus the given product is reverse engineered and prototyped using 3D Printer.
+###   Thus, the given product is reverse engineered and prototyped using 3D Printer.
