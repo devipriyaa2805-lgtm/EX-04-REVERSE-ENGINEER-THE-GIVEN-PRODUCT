@@ -1,4 +1,4 @@
-# Ex.No 10 - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex.No 4 - REVERSE ENGINEER THE GIVEN PRODUCT
 
 ### DATE: 06-12-2026
 
@@ -32,11 +32,11 @@
 
 ## INPUT:
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d1febcff-464c-4eae-9f5f-af56c23011f0" />
+<img width="449" height="473" alt="Screenshot (243)" src="https://github.com/user-attachments/assets/49729a73-b7d9-4c21-a122-0a03dda6484c" />
 
 ### OUTPUT:
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/21fd243a-d5c1-4a67-9db9-db151243ae60" />
+<img width="1920" height="1080" alt="Screenshot (241)" src="https://github.com/user-attachments/assets/13fdec74-9719-4a4f-9c2d-37454ad05cda" />
 
 ### Name: Devi Priya S
 ### Register Number: 26016704
